@@ -1,0 +1,5 @@
+name: ai-code-reviewer
+metadata:
+  template: ai-code-reviewer@0.1.0
+infra:
+  provider: bicep
