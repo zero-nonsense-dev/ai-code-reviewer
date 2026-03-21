@@ -62,7 +62,7 @@ Write-Host ""
 # Get API key from Azure 
 Write-Host "🔑 Retrieving Azure OpenAI API key..." -ForegroundColor Yellow
 $OPENAI_KEY = az cognitiveservices account keys list `
-    --name aoai-code-reviewer-prod `
+    --name ao-ai-reviewer-prod `
     --resource-group $ResourceGroup `
     --query "key1" -o tsv
 

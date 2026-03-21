@@ -55,7 +55,7 @@ echo ""
 # Get API key from Azure 
 echo "🔑 Retrieving Azure OpenAI API key..."
 OPENAI_KEY=$(az cognitiveservices account keys list \
-  --name aoai-code-reviewer-prod \
+  --name ao-ai-reviewer-prod \
   --resource-group "$RESOURCE_GROUP" \
   --query "key1" -o tsv)
 
