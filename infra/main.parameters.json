@@ -9,7 +9,7 @@
       "value": "eastus"
     },
     "openAIAccountName": {
-      "value": "aoai-reviewer-dev1"
+      "value": "ao-ai-reviewer-prod"
     },
     "openAIDeploymentName": {
       "value": "gpt-4o-mini-prod"

@@ -1,0 +1,181 @@
+{
+  "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.Resources/deployments/main",
+  "location": null,
+  "name": "main",
+  "properties": {
+    "correlationId": "77931fa6-1e46-4105-9fb8-0c301020fd22",
+    "debugSetting": null,
+    "dependencies": [
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.CognitiveServices/accounts/ao-ai-reviewer-prod",
+            "resourceGroup": "rg-ai-code-reviewer-prod",
+            "resourceName": "ao-ai-reviewer-prod",
+            "resourceType": "Microsoft.CognitiveServices/accounts"
+          }
+        ],
+        "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.CognitiveServices/accounts/ao-ai-reviewer-prod/deployments/gpt-4o-mini-prod",
+        "resourceGroup": "rg-ai-code-reviewer-prod",
+        "resourceName": "ao-ai-reviewer-prod/gpt-4o-mini-prod",
+        "resourceType": "Microsoft.CognitiveServices/accounts/deployments"
+      }
+    ],
+    "diagnostics": null,
+    "duration": "PT25.827242S",
+    "error": null,
+    "extensions": [],
+    "mode": "Incremental",
+    "onErrorDeployment": null,
+    "outputResources": [
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.CognitiveServices/accounts/ao-ai-reviewer-prod",
+        "identifiers": null,
+        "resourceGroup": "rg-ai-code-reviewer-prod",
+        "resourceType": "Microsoft.CognitiveServices/accounts"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.CognitiveServices/accounts/ao-ai-reviewer-prod/deployments/gpt-4o-mini-prod",
+        "identifiers": null,
+        "resourceGroup": "rg-ai-code-reviewer-prod",
+        "resourceType": "Microsoft.CognitiveServices/accounts/deployments"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.OperationalInsights/workspaces/law-code-reviewer-prod",
+        "identifiers": null,
+        "resourceGroup": "rg-ai-code-reviewer-prod",
+        "resourceType": "Microsoft.OperationalInsights/workspaces"
+      }
+    ],
+    "outputs": {
+      "azureOpenAIDeployment": {
+        "type": "String",
+        "value": "gpt-4o-mini-prod"
+      },
+      "azureOpenAIEndpoint": {
+        "type": "String",
+        "value": "https://ao-ai-reviewer-prod.openai.azure.com"
+      },
+      "logAnalyticsWorkspaceId": {
+        "type": "String",
+        "value": "28c8eedf-68d3-45fc-9df6-f79a40a76941"
+      },
+      "logAnalyticsWorkspaceResourceId": {
+        "type": "String",
+        "value": "/subscriptions/41ed14e3-32ad-413e-8c60-098816fb3742/resourceGroups/rg-ai-code-reviewer-prod/providers/Microsoft.OperationalInsights/workspaces/law-code-reviewer-prod"
+      }
+    },
+    "parameters": {
+      "environmentName": {
+        "type": "String",
+        "value": "prod"
+      },
+      "location": {
+        "type": "String",
+        "value": "eastus"
+      },
+      "logAnalyticsWorkspaceName": {
+        "type": "String",
+        "value": "law-code-reviewer-prod"
+      },
+      "openAIAccountName": {
+        "type": "String",
+        "value": "ao-ai-reviewer-prod"
+      },
+      "openAIDeploymentName": {
+        "type": "String",
+        "value": "gpt-4o-mini-prod"
+      },
+      "openAIModelFormat": {
+        "type": "String",
+        "value": "OpenAI"
+      },
+      "openAIModelName": {
+        "type": "String",
+        "value": "gpt-4o-mini"
+      },
+      "openAIModelVersion": {
+        "type": "String",
+        "value": "2024-07-18"
+      }
+    },
+    "parametersLink": null,
+    "providers": [
+      {
+        "id": null,
+        "namespace": "Microsoft.CognitiveServices",
+        "providerAuthorizationConsentState": null,
+        "registrationPolicy": null,
+        "registrationState": null,
+        "resourceTypes": [
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "eastus"
+            ],
+            "properties": null,
+            "resourceType": "accounts",
+            "zoneMappings": null
+          },
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              null
+            ],
+            "properties": null,
+            "resourceType": "accounts/deployments",
+            "zoneMappings": null
+          }
+        ]
+      },
+      {
+        "id": null,
+        "namespace": "Microsoft.OperationalInsights",
+        "providerAuthorizationConsentState": null,
+        "registrationPolicy": null,
+        "registrationState": null,
+        "resourceTypes": [
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "eastus"
+            ],
+            "properties": null,
+            "resourceType": "workspaces",
+            "zoneMappings": null
+          }
+        ]
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "templateHash": "10510001214772805866",
+    "templateLink": null,
+    "timestamp": "2026-03-21T13:31:57.408437+00:00",
+    "validatedResources": null,
+    "validationLevel": null
+  },
+  "resourceGroup": "rg-ai-code-reviewer-prod",
+  "tags": null,
+  "type": "Microsoft.Resources/deployments"
+}
