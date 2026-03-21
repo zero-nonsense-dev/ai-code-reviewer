@@ -13,7 +13,43 @@ permissions:
   pull-requests: write
   issues: write
 
+name: Test ai-code-reviewer
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
 jobs:
+  ai-code-reviewer-live:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run ai-code-reviewer (live check)
+        uses: ./ # or zero-nonsense-dev/ai-code-reviewer@main if published
+        with:
+          # Add required inputs here if any
+        continue-on-error: false
+
+  ai-code-reviewer-small-code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create small test file
+        run: |
+          echo "function hello() { console.log('Hello, world!'); }" > test.js
+
+      - name: Run ai-code-reviewer on test file
+        uses: ./ # or zero-nonsense-dev/ai-code-reviewer@main if published
+        with:
+          # Add required inputs here if any
+          path: test.js # Example input, adjust as needed
+        continue-on-error: false
   review:
     if: |
       github.event_name == 'pull_request' ||
