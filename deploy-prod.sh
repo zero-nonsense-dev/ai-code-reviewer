@@ -5,7 +5,7 @@
 set -e
 
 SUBSCRIPTION_ID="${1:-}"
-RESOURCE_GROUP="${2:-rg-code-reviewer-prod}"
+RESOURCE_GROUP="${2:-rg-ai-code-reviewer-prod}"
 
 if [ -z "$SUBSCRIPTION_ID" ]; then
   echo "❌ Error: Subscription ID required"

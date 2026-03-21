@@ -6,7 +6,7 @@ param(
     [string]$SubscriptionId,
     
     [Parameter(Mandatory=$false)]
-    [string]$ResourceGroup = "rg-code-reviewer-prod",
+    [string]$ResourceGroup = "rg-ai-code-reviewer-prod",
     
     [Parameter(Mandatory=$false)]
     [string]$Location = "westeurope"
